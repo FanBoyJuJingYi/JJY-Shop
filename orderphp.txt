@@ -1,0 +1,14 @@
+Name: huangshi
+Email: jjy@gmail.com
+Phonenumber: 123456789
+Address: 120 nguyễn huy tưởng
+=================================================================
+HÓA ĐƠN
+
+Product name: Quần Jean x 1
+Price per product: $320000
+Total Price: $320000
+
+=================================================================
+Total Price: $320000
+Final Total: $320010
